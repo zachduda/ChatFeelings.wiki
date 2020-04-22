@@ -37,16 +37,13 @@ public class Main extends JavaPlugin implements Listener {
 }
 ```
 #### Code Explanation:
-```java
-boolean useCF;``` - This is just a variable that is either true or false. Right now it has no setting until the onEnable() sets it to true or false.
+`boolean useCF;` - This is just a variable that is either true or false. Right now it has no setting until the onEnable() sets it to true or false.
 
-```java
-if (getServer().getPluginManager().isPluginEnabled("ChatFeelings") &&
+`if (getServer().getPluginManager().isPluginEnabled("ChatFeelings") &&
 (getServer().getPluginManager().getPlugin("ChatFeelings")
-`!= null))``` - This line checks to see if ChatFeelings is not only enabled, but also not returning null. (Basically ensuring we can use the API without any problems)
+`!= null))` - This line checks to see if ChatFeelings is not only enabled, but also not returning null. (Basically ensuring we can use the API without any problems)
 
-```java
-useCF = true;``` - This sets that boolean we told you about earlier to true. Now we can do if(useCF) { } to run things only if ChatFeelings is available.
+`useCF = true;` - This sets that boolean we told you about earlier to true. Now we can do if(useCF) { } to run things only if ChatFeelings is available.
 
 
 ## Adding Functionality
