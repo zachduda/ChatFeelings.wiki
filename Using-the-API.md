@@ -36,15 +36,17 @@ public class Main extends JavaPlugin implements Listener {
     }
 }
 ```
-​
 #### Code Explanation:
-`boolean useCF;` - This is just a variable that is either true or false. Right now it has no setting until the onEnable() sets it to true or false.
+```java
+boolean useCF;``` - This is just a variable that is either true or false. Right now it has no setting until the onEnable() sets it to true or false.
 
-`if (getServer().getPluginManager().isPluginEnabled("ChatFeelings") &&`
-`(getServer().getPluginManager().getPlugin("ChatFeelings")`
-`!= null))` - This line checks to see if ChatFeelings is not only enabled, but also not returning null. (Basically ensuring we can use the API without any problems)
+```java
+if (getServer().getPluginManager().isPluginEnabled("ChatFeelings") &&
+(getServer().getPluginManager().getPlugin("ChatFeelings")
+`!= null))``` - This line checks to see if ChatFeelings is not only enabled, but also not returning null. (Basically ensuring we can use the API without any problems)
 
-`useCF = true;` - This sets that boolean we told you about earlier to true. Now we can do if(useCF) { } to run things only if ChatFeelings is available.
+```java
+useCF = true;``` - This sets that boolean we told you about earlier to true. Now we can do if(useCF) { } to run things only if ChatFeelings is available.
 
 
 ## Adding Functionality
@@ -65,15 +67,14 @@ Now, after our onEnable(), we are going to check for PlayerJoinEvent and see if 
         }
     }
 }```
-​
-#### Code Explanation:
+​#### Code Explanation:
 `@EventHandler` - Tells our plugin to listen to the event we are about to declare below.
 
 `public void onJoin(PlayerJoinEvent e)` - This is us saying that we want to do what's below on PlayerJoinEvent, AKA, when the player joins the server.
 
 `if(useCF)` - This tells the plugin, only do what's below if ChatFeelings is loaded. You can get this to work by doing the code put above where we specify the boolean in the onEnable(). While optional, it's a nice thing to have to prevent any errors on every single join if the plugin is ever not found.
 
-`Player player = e.getPlayer()`; - This just helps us not have to type e.getPlayer() everytime we want the player from the event. Also is a bit more efficient.
+`Player player = e.getPlayer();` - This just helps us not have to type e.getPlayer() everytime we want the player from the event. Also is a bit more efficient.
 
 `ChatFeelingsAPI.isMuted(playername)` - Similar to ChatFeelingsAPI.isBanned(playername), this checks through any loaded ignoring/mute plugins in addition to ChatFeeling's own database to test and see if a certain player is muted from chatting on the server. There is no need to use ChatFeelingsAPI.hasPlayedBefore, as isMuted will check for you!
 
