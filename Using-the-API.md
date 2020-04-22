@@ -9,11 +9,13 @@ Making it as easy as possible to add your own touch to your server.
 
 ## Adding a Soft Dependency
 First, let's make sure that ChatFeelings is included as a soft-dependency in your plugin.yml so that way ChatFeelings is started before your plugin.​
-```name: MyTestPlugin
+```java
+name: MyTestPlugin
 version: 0.1
 main: com.zach_attack.my_plugin.Main
 softdepend: [ChatFeelings]
-api-version: 1.15```
+api-version: 1.15
+```
 As you can see, we added softdepend: ChatFeelings
 to our plugin.yml. Do note that the other variables can be changed to your liking :)​
 
@@ -21,19 +23,21 @@ to our plugin.yml. Do note that the other variables can be changed to your likin
 ## Adding an onEnable() check
 Second, let's make sure that ChatFeelings is available to use on this server. To do so, we will be using a boolean that we can just check if it's true before using anything.
 
-`public class Main extends JavaPlugin implements Listener {`
-    `boolean useCF;`
-    `public void onEnable() {`
-        `if (getServer().getPluginManager().isPluginEnabled("ChatFeelings") &&`
-         `(getServer().getPluginManager().getPlugin("ChatFeelings") != null))  {`
-            `useCF = true;`
-        `} else {`
-            `useCF = false;`
-        `}`
-    `}`
-`}`
+```java
+public class Main extends JavaPlugin implements Listener {
+    boolean useCF;
+    public void onEnable() {
+        if (getServer().getPluginManager().isPluginEnabled("ChatFeelings") &&
+         (getServer().getPluginManager().getPlugin("ChatFeelings") != null))  {
+            useCF = true;
+        } else {
+            useCF = false;
+        }
+    }
+}
+```
 ​
-### Code Explanation:
+#### Code Explanation:
 `boolean useCF;` - This is just a variable that is either true or false. Right now it has no setting until the onEnable() sets it to true or false.
 
 `if (getServer().getPluginManager().isPluginEnabled("ChatFeelings") &&`
@@ -48,20 +52,21 @@ Now onto the good stuff. For the sake of simplicity, we are going to check if Ch
 
 Now, after our onEnable(), we are going to check for PlayerJoinEvent and see if they’re muted. This checks Chatfeelings’ mute system in addition to Essentials, LiteBans, & AdvancedBan.​
 ​
-`    @EventHandler`
-    `public void onJoin(PlayerJoinEvent e)`
-    `{`
-        `Player player = e.getPlayer();`
+```java
+   @EventHandler
+    public void onJoin(PlayerJoinEvent e)
+    {
+        Player player = e.getPlayer();
  
-        `if(useCF) {  // Checks that boolean from our onEnable if ChatFeelings is ready to use.`
-        `if(ChatFeelingsAPI.isMuted(player)) {  // Checks through all plugins and CF on the server to see if the player is muted.`
-                `player.sendMessage(¨You are unable to use ChatFeelingś emotions.");`
-             `}`
-        `}`
-    `}`
-`}`
+        if(useCF) {  // Checks that boolean from our onEnable if ChatFeelings is ready to use.
+        if(ChatFeelingsAPI.isMuted(player)) {  // Checks through all plugins and CF on the server to see if the player is muted.
+                player.sendMessage(¨You are unable to use ChatFeelings emotions.");
+             }
+        }
+    }
+}```
 ​
-### Code Explanation:
+#### Code Explanation:
 `@EventHandler` - Tells our plugin to listen to the event we are about to declare below.
 
 `public void onJoin(PlayerJoinEvent e)` - This is us saying that we want to do what's below on PlayerJoinEvent, AKA, when the player joins the server.
