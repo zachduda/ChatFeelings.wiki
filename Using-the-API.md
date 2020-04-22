@@ -9,11 +9,11 @@ Making it as easy as possible to add your own touch to your server.
 
 ## Adding a Soft Dependency
 First, let's make sure that ChatFeelings is included as a soft-dependency in your plugin.yml so that way ChatFeelings is started before your plugin.​
-`name: MyTestPlugin`
-`version: 0.1`
-`main: com.zach_attack.my_plugin.Main`
-`softdepend: [ChatFeelings]`
-`api-version: 1.15`
+```name: MyTestPlugin
+version: 0.1
+main: com.zach_attack.my_plugin.Main
+softdepend: [ChatFeelings]
+api-version: 1.15```
 As you can see, we added softdepend: ChatFeelings
 to our plugin.yml. Do note that the other variables can be changed to your liking :)​
 
