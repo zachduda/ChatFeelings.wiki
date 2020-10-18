@@ -5,18 +5,18 @@
 
 Returns the number of times a player has used a certain feeling.
 * `%chatfeelings_total_hugs%`
-* `%chatfeelings_total_slap%`
-* `%chatfeelings_total_poke%`
-* `%chatfeelings_total_highfive%`
-* `%chatfeelings_total_facepalm%`
-* `%chatfeelings_total_yell%`
-* `%chatfeelings_total_bite%`
-* `%chatfeelings_total_snuggle%`
-* `%chatfeelings_total_shake%`
-* `%chatfeelings_total_stab%`
-* `%chatfeelings_total_kiss%`
-* `%chatfeelings_total_punch%`
-* `%chatfeelings_total_murder%`
+* `%chatfeelings_total_slaps%`
+* `%chatfeelings_total_pokes%`
+* `%chatfeelings_total_highfives%`
+* `%chatfeelings_total_facepalms%`
+* `%chatfeelings_total_yellz%`
+* `%chatfeelings_total_bites%`
+* `%chatfeelings_total_snuggles%`
+* `%chatfeelings_total_shakes%`
+* `%chatfeelings_total_stabs%`
+* `%chatfeelings_total_kisss%`
+* `%chatfeelings_total_punchs%`
+* `%chatfeelings_total_murders%`
 * `%chatfeelings_total_hugs%`
 * `%chatfeelings_total_bois%`
 * `%chatfeelings_total_dabs%`
