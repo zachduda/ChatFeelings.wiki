@@ -9,13 +9,13 @@ Returns the number of times a player has used a certain feeling.
 * `%chatfeelings_total_pokes%`
 * `%chatfeelings_total_highfives%`
 * `%chatfeelings_total_facepalms%`
-* `%chatfeelings_total_yellz%`
+* `%chatfeelings_total_yells%`
 * `%chatfeelings_total_bites%`
 * `%chatfeelings_total_snuggles%`
 * `%chatfeelings_total_shakes%`
 * `%chatfeelings_total_stabs%`
-* `%chatfeelings_total_kisss%`
-* `%chatfeelings_total_punchs%`
+* `%chatfeelings_total_kisses%`
+* `%chatfeelings_total_punches%`
 * `%chatfeelings_total_murders%`
 * `%chatfeelings_total_hugs%`
 * `%chatfeelings_total_bois%`
@@ -24,6 +24,3 @@ Returns the number of times a player has used a certain feeling.
 * `%chatfeelings_total_scorns%`
 * `%chatfeelings_total_pats%`
 * `%chatfeelings_total_stalks%`
-* `%chatfeelings_total_spooks%`
-
-**NOTE: ** The spook variable is LIMITED TIME and may break after October!
