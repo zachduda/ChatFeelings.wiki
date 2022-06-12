@@ -1,1 +1,1 @@
-![](https://github.com/zachduda/ChatFeelings/blob/master/Images/ChatFeelingsBottomBanner.png?raw=true)
+This wiki is incomplete. Thank you for your understanding.
