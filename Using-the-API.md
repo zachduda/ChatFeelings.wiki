@@ -1,4 +1,4 @@
-![[ChatFeelings Banner]](https://www.spigotmc.org/attachments/chatfeelings-png.368579/)
+![[ChatFeelings Banner]](Images/chatfeelingsbanner.png?raw=true)
 ## About the API
 The ChatFeelingsAPI was created with the developer in mind.
 Making it as easy as possible to add your own touch to your server.
