@@ -1,4 +1,4 @@
-![[ChatFeelings Banner]](Images/chatfeelingsbanner.png?raw=true)
+![[ChatFeelings Banner]](https://raw.githubusercontent.com/zachduda/ChatFeelings/master/Images/chatfeelingsbanner.png)
 ## About the API
 The ChatFeelingsAPI was created with the developer in mind.
 Making it as easy as possible to add your own touch to your server.
