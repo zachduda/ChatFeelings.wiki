@@ -1,0 +1,1 @@
+![](https://github.com/zachduda/ChatFeelings/blob/master/Images/ChatFeelingsBottomBanner.png?raw=true)
