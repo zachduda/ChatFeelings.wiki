@@ -24,3 +24,4 @@ Returns the number of times a player has used a certain feeling.
 * `%chatfeelings_total_scorns%`
 * `%chatfeelings_total_pats%`
 * `%chatfeelings_total_stalks%`
+* `%chatfeelings_total_sus%`
