@@ -1,4 +1,4 @@
-![ChatFeelings Banner](Images/chatfeelingsbanner.png?raw=true)
+![ChatFeelings Banner](https://github.com/zachduda/ChatFeelings/blob/master/Images/chatfeelingsbanner.png?raw=true)
 
 # Version Compatibility
 1.13, 1.14, 1.15, 1.16, 1.17, 1.18, 1.19 - **Fully Supported**
@@ -28,7 +28,7 @@ With Particles, Unique Sound Effects, Screen Shakes, Seasonal Commands, Ignoring
 
 
 # Example:
-[ChatFeelings Screenshot Example with /hug](https://github.com/zachduda/ChatFeelings/blob/master/Images/ChatFeelings_Example.png?raw=true)
+![ChatFeelings Screenshot Example with /hug](https://github.com/zachduda/ChatFeelings/blob/master/Images/ChatFeelings_Example.png?raw=true)
 
 
 ![Command Console](https://github.com/zachduda/ChatFeelings/blob/master/Images/ChatFeelingsCommands.png?raw=true)
@@ -73,13 +73,13 @@ All "Feeling" commands can be added with chatfeelings.all
 NOTE: Feeling permissions are disabled by default. Set “Use-Feeling-Permissions” in your config to true to use them!
 
 
-[Reel](https://github.com/zachduda/ChatFeelings/blob/master/Images/ChatFeelingsVideos.png?raw=true)
+![Reel](https://github.com/zachduda/ChatFeelings/blob/master/Images/ChatFeelingsVideos.png?raw=true)
 # Videos
 <iframe width="500" height="300" src="https://www.youtube.com/embed/TNQmkMoiNkE" title="Minecraft Plugin Display: Chat Feelings" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 For ChatFeelings v4.6.9 By: Eric Barbwire
 
 
-[Magic Hat](https://github.com/zachduda/ChatFeelings/blob/master/Images/ChatFeelingsFeatures.png?raw=true)
+![Magic Hat](https://github.com/zachduda/ChatFeelings/blob/master/Images/ChatFeelingsFeatures.png?raw=true)
 # Features
 ✓ [Placeholders ](https://github.com/zachduda/ChatFeelings/wiki/Placeholders)(via Placeholder API)
 ✓ Lightweight & easy to use.
@@ -106,12 +106,12 @@ For ChatFeelings v4.6.9 By: Eric Barbwire
 ✓ Easy to use [API](https://www.spigotmc.org/wiki/chatfeelings-api/).
 
 
-[FAQ Bubble](https://github.com/zachduda/ChatFeelings/blob/master/Images/ChatFeelingsFAQ.png?raw=true)
-Frequently Asked Questions
+![FAQ Bubble](https://github.com/zachduda/ChatFeelings/blob/master/Images/ChatFeelingsFAQ.png?raw=true)
+# Frequently Asked Questions
 ​
 
 
-[Folder](https://github.com/zachduda/ChatFeelings/blob/master/Images/ChatFeelingsFiles.png?raw=true)
+![Folder](https://github.com/zachduda/ChatFeelings/blob/master/Images/ChatFeelingsFiles.png?raw=true)
 # Files
 Another amazing feature about ChatFeelings, is how it is extremely customizable.
 ​
@@ -121,11 +121,10 @@ Spoiler: Emotes.yml
 ​
 Spoiler: Messages.yml
 
- icons8-discord-100.png 
+
 Support Discord
 Having trouble? Let me know on our support discord for a speedy quick response.
 
 Please read the FAQ above, as it may already answer your question!
 
-[​IMG]
- chatfeelingsfooter.png
+![](https://github.com/zachduda/ChatFeelings/blob/master/Images/ChatFeelingsBottomBanner.png?raw=true)
